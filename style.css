@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e8f0f2;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.box {
+    background: #ffe1ec;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #ff72a1;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}

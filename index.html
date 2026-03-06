@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Encrypt & Decrypt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Secret Message Tool</h1>
+
+    <div class="container">
+
+        <div class="box">
+            <h2>Encryption</h2>
+            <textarea id="encryptInput" placeholder="Enter text to encrypt"></textarea>
+            <button onclick="encryptText()">Encrypt</button>
+            <textarea id="encryptOutput" placeholder="Encrypted text appears here"></textarea>
+        </div>
+
+        <div class="box">
+            <h2>Decryption</h2>
+            <textarea id="decryptInput" placeholder="Enter encrypted text"></textarea>
+            <button onclick="decryptText()">Decrypt</button>
+            <textarea id="decryptOutput" placeholder="Decrypted text appears here"></textarea>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
